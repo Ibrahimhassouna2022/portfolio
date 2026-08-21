@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ibrahim Falah Hassouna — CV</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --accent: #0369a1;
+      --soft: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--ink);
+      background: #e2e8f0;
+      line-height: 1.45;
+    }
+    .page {
+      max-width: 820px;
+      margin: 24px auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+    .header {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      padding: 28px 32px;
+      border-bottom: 3px solid var(--accent);
+      background: linear-gradient(180deg, #f8fafc, #fff);
+    }
+    .photo {
+      width: 96px;
+      height: 96px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 28px;
+      letter-spacing: 0.2px;
+    }
+    .role {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .content { padding: 24px 32px 32px; }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    section { margin-bottom: 22px; }
+    p { margin: 0 0 8px; color: #1e293b; font-size: 14px; }
+    .job { margin-bottom: 14px; }
+    .job-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .job-date { color: var(--muted); font-weight: 600; white-space: nowrap; }
+    ul { margin: 6px 0 0; padding-left: 18px; color: #334155; font-size: 13.5px; }
+    li { margin-bottom: 4px; }
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 20px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .skills strong { color: var(--ink); }
+    .actions {
+      max-width: 820px;
+      margin: 0 auto 24px;
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+      padding: 0 8px;
+    }
+    .actions button, .actions a {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .actions a.secondary {
+      background: #fff;
+      color: var(--accent);
+    }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; border: none; max-width: none; }
+      .actions { display: none; }
+    }
+    @media (max-width: 640px) {
+      .header { flex-direction: column; text-align: center; }
+      .skills { grid-template-columns: 1fr; }
+      .job-title { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="actions">
+    <button onclick="window.print()">Print / Save as PDF</button>
+    <a class="secondary" href="/">Back to Portfolio</a>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <img class="photo" src="/ibrahim-formal.png" alt="Ibrahim Hassouna" />
+      <div>
+        <h1>Ibrahim Falah Hassouna</h1>
+        <p class="role">Full-Stack Developer</p>
+        <p class="meta">
+          Gaza, Palestine · 0593280628 ·
+          <a href="mailto:ibrahimhassona785@gmail.com">ibrahimhassona785@gmail.com</a><br />
+          <a href="https://www.linkedin.com/in/ibrahim-hassoua-b364013aa" target="_blank" rel="noreferrer">LinkedIn</a>
+          ·
+          <a href="https://github.com/Ibrahimhassouna2022" target="_blank" rel="noreferrer">GitHub</a>
+        </p>
+      </div>
+    </header>
+
+    <div class="content">
+      <section>
+        <h2>Summary</h2>
+        <p>
+          Results-driven Software Development graduate from the Islamic University of Gaza (Excellent honors).
+          Full-Stack Developer specializing in scalable web applications with Laravel backends and modern JavaScript frontends.
+          Strong foundation in APIs, databases, authentication, and clean architecture.
+        </p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="job-title">
+            <span>Backend Developer Intern &amp; Team Lead — BBD Agency</span>
+            <span class="job-date">2026</span>
+          </div>
+          <ul>
+            <li>Led architectural planning, task allocation, and backend delivery with the team.</li>
+            <li>Designed secure RESTful APIs with Laravel for mobile applications.</li>
+            <li>Managed database schemas, authentication workflows, and system logic.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-title">
+            <span>Full-Stack Developer — Aristo Sof</span>
+            <span class="job-date">2026</span>
+          </div>
+          <ul>
+            <li>Built end-to-end web applications using Laravel and JavaScript.</li>
+            <li>Worked in agile workflows with Jira, sprint planning, and stand-ups.</li>
+            <li>Designed and optimized relational database schemas.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="job">
+          <div class="job-title"><span>Gradly API</span></div>
+          <ul><li>AI/LLM backend with natural language queries, prompt orchestration, CI/CD and VPS deployment.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-title"><span>SaaS Messaging / Volunteer Platform</span></div>
+          <ul><li>Laravel 12 system with RBAC, Redis queues, Horizon monitoring, and AWS EC2 deployment.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-title"><span>OperationGPT</span></div>
+          <ul><li>AI-powered backend APIs with microservices architecture for humanitarian aid coordination.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-title"><span>E-commerce Platform</span></div>
+          <ul><li>Laravel 12 store with multi-language support, AI-assisted shopping, RBAC, and Docker.</li></ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <div class="skills">
+          <div><strong>Backend:</strong> PHP, Laravel, Node.js, Express, REST, JWT, RBAC</div>
+          <div><strong>Frontend:</strong> JavaScript, React, Next.js, HTML/CSS, Tailwind</div>
+          <div><strong>Databases:</strong> MySQL, MongoDB, Redis, SQLite</div>
+          <div><strong>Tools:</strong> Git, GitHub, Docker, Linux, SSH, Jira</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="job-title">
+          <span>Bachelor's in Software Development — Islamic University of Gaza</span>
+          <span class="job-date">2022 – 2026</span>
+        </div>
+        <p>Excellent honors</p>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Node.js Developer</li>
+          <li>Frontend Design &amp; Development</li>
+          <li>Freelance Skills Training</li>
+          <li>Back-end at BBD Agency (BBD Select)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
